@@ -1,0 +1,249 @@
+Restrict Key
+
+Usage Limits (Credits)
+
+Monthly
+
+Unlimited
+Endpoints
+
+Text to Speech
+
+
+No Access
+
+
+Access
+
+Speech to Speech
+
+
+No Access
+
+
+Access
+
+Speech to Text
+
+
+No Access
+
+
+Access
+
+Sound Effects
+
+
+No Access
+
+
+Access
+
+Audio Isolation
+
+
+No Access
+
+
+Access
+
+Music Generation
+
+
+No Access
+
+
+Access
+
+Dubbing
+
+
+No Access
+
+
+Read
+
+
+Write
+
+ElevenAgents
+
+
+No Access
+
+
+Read
+
+
+Write
+
+Projects
+
+
+No Access
+
+
+Read
+
+
+Write
+
+Audio Native
+
+
+No Access
+
+
+Read
+
+
+Write
+
+Voices
+
+
+No Access
+
+
+Read
+
+
+Write
+
+Voice Generation
+
+
+No Access
+
+
+Access
+
+Forced Alignment
+
+
+No Access
+
+
+Access
+
+Administration
+
+History
+
+
+No Access
+
+
+Read
+
+
+Write
+
+Models
+
+
+No Access
+
+
+Access
+
+Pronunciation Dictionaries
+
+
+No Access
+
+
+Read
+
+
+Write
+
+User
+
+
+No Access
+
+
+Read
+
+
+Write
+
+Workspace
+
+
+No Access
+
+
+Read
+
+
+Write
+
+Workspace Analytics
+
+
+No Access
+
+
+Access
+
+Webhooks
+
+
+No Access
+
+
+Access
+
+Service Accounts
+
+
+No Access
+
+
+Access
+
+Group Members
+
+
+No Access
+
+
+Access
+
+Workspace Members Read
+
+
+No Access
+
+
+Access
+
+Workspace Members Invite
+
+
+No Access
+
+
+Access
+
+Workspace Members Remove
+
+
+No Access
+
+
+Access
+
+Terms of Service Accept
+
+
+No Access
+
+
+Access
+
+Audit Log Read
+
+

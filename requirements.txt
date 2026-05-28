@@ -1,0 +1,11 @@
+openai-whisper
+transformers
+sentencepiece
+sacremoses
+torch
+groq
+elevenlabs
+gradio
+soundfile
+librosa
+numpy
