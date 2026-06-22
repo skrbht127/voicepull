@@ -1,13 +1,3 @@
----
-title: Multilingual Voice Synthesis Pipeline
-emoji: 🎙️
-colorFrom: purple
-colorTo: purple
-sdk: gradio
-app_file: app.py
-pinned: false
----
-
 # 🎙️ Multilingual Voice Synthesis Pipeline
 
 > Transcribe → Translate → Culturally Adapt → Synthesize — across English, Hindi, Korean & Urdu.
